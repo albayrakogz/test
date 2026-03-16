@@ -1,0 +1,1 @@
+import{r as t}from"./react.CagK8l2W.js";import{a2 as e}from"./index.BvY78shU.js";const s=()=>{const o=t.useContext(e);if(!o)throw new Error("Use useModalContext inside ModalContextProvider");return o};export{s as u};

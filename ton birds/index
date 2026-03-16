@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" />
+        <title>Birds Empire</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+            rel="stylesheet"
+        />
+        
+        
+    <script data-script-description="Environment variables injected by vite-envs">
+      (function (){
+        var envWithValuesInBase64 = {"VITE_APP_VERSION":`eEFwV2RSclg5OWtQclZnZ0UiMC4wLjMiCg==`,"BASE_URL":`eEFwV2RSclg5OWtQclZnZ0UiLyIK`,"MODE":`eEFwV2RSclg5OWtQclZnZ0UicHJvZHVjdGlvbiIK`,"DEV":`eEFwV2RSclg5OWtQclZnZ0VmYWxzZQo=`,"PROD":`eEFwV2RSclg5OWtQclZnZ0V0cnVlCg==`,"VITE_API_BASE_URL":`aHR0cHM6Ly90b24tYmlyZHMudGVjaC9hcGkvdjEvCg==`,"VITE_APP_URL":`aHR0cHM6Ly90b24tYmlyZHMudGVjaAo=`,"VITE_APP_NAME":`VG9uX0JpcmRzX0JvdAo=`,"VITE_TELEGRAM_SUPPORT":`VG9uQmlyZHNTdXBwb3J0Qm90Cg==`,"VITE_TONAPI_KEY":`eEFwV2RSclg5OWtQclZnZ0UiIgo=`,"VITE_TON_APPROVED_JETTONS":`RVFCS1ZVSkVqakJCU3dVMkRLVElNRDYtblZIUjhJcHhoX1JkeHdqdE5JYlIwT0l3LEVRRFFFVXIw
+TFBpOG02RDZGMFdydnVvazd0WmJBY3IweW4yWTdoSzI5MU1Nek1qTSxFUURDYjJsb01JQjhZUzUz
+R0VvMnIyZ2dTOUFXMUR6LXpYX2FzNER0eFhWMXU4WFksRVFEMXRoWThEVnZXR1dtVi1wRnBpei14
+d1VHVW54N3pBVG1YRGJKb09ham1jcmRZLEVRQjQyMHlRc1pvYkdjeTBWWURmU0tIcEcyUVFsdy1q
+MWZfdFB1MUo0ODhJX19QWCxFUUJoS1Q0LU9hU1pheEJCY3ZERTR1OHMzTDF2OHVfNmNIeFNKUVdj
+enRsZDZBRnQsRVFDdmEtT2Y3YWNRZFVfcGlBRGRsY2J6c0Z0QS14Sndab2N0ejhaT1hCZEJvYUI4
+LEVRQkI3UldPMHF6bzZKaGlrWExqbUtKYzgxSVM0SlIwY3ljNWJQQUxfaDBHR214VyxFUUFRWGxX
+SnZHYmJGZkU4RjNvUzhzODdsSWdkb3ZTNDU1SXNXRmFSZG1KZXRUb24sRVFBUVpFZjZBLUJmTjh3
+WVZuamR5UFdwQ1h3a1RTamhmRjVaV1A3QWpSZU00ZUVJLEVRQ04yZGt2YW9zVmpwYTlYb3p6TjB3
+bTFNQmNJMkdUTjcxQ1d2UnpJc1NIN0lSSCxFUUM5OF9xQW1ORXB0VXRQYzdXNnhkSGhfWkhyQlVG
+cHc1RnRfSXpOVTIwUUFKYXYsRVFDNHlOWGlqaDJFSnFEcFB1bnNqak5lTEc3VlFGZGJWSDY0UUlY
+NWFvd3lYMGJoLEVRQnYyY0VKLVQtMUdOUmR6YVlfSllvSnZwQUlTdUZIT0ttSlpQUW5vVXFFSFRs
+VSxFUUEya0NWTndWc2lsMkVNMm1CMFNrWHl0eENxUWpTNG10dGpEcG5YbXdHOVQ2Yk8sRVFDRXF6
+MngzLVViX0VPNFk1Nzk4Tk5vcUt3MXRQX3RKNmI5eS1YMEM0dXZzOFpmLEVRQ3dlMGczY0VGaHN6
+NFZLNW5ydE9aQmtGZVNJU3hoQ1ZVcXZPTjdJbV9fU09PTixFUUEzQXNoUEVWbHk4d1E2bVppbmNy
+S0NfQ2tKU0tYcXFqeWcwVk1zVmpGX0NBVFMsRVFDanNZaWE3ZVp6T2dnT3Y5QTY0VnpIYUdFb2Mx
+eEVHZ0hiZUpTQm44alVDbEMzLEVRRC1jdlIwTno2WEF5UkJ2Ymh6LWFiVHJSQzZzSTV0dkh2dnBl
+UXJhVjlVQUFENyxFUUFzSmVPR3l4WW1BeXJ2NWk5amZnTkxVMHlYZVhTNFh6Z0xXbGxKTlBJMDRo
+WkcsRVFCNHpadXNIc2JVMnZWVFBxamhsb2tJT29pWmhFZENNVDcwM0NXRXpoVE9vX19YLEVRQjRV
+eXVIN0puMklub0FFT25QV2ZXcTRINElQeUtUUjlfcWItT01CWmtuaXh5cixFUUF1bkpfZzNhc3do
+bTRXS3JWeExUM3pVSG9adGcxa29CNTh3NXpNUVRGVk1pNjQsRVFBODVQNllpdTI5NGtmX2tNdDFs
+NEVmQ3ZIVUtybUJmX0xvN3FwMjV0YXNQSkFWLEVRQ0ZWTmxSYi1OSEhEUWZ2M1E5eHZEWEJMSmxh
+eTg1NV94UkVzcTVaRFg2S04tdyxFUUNiS01UbUVBZFNuenNLODVMT3BhRGtESDNIanVqRWJUZVBN
+U2VpcnZFYU5xLVUsRVFDQWo1b2lSUnJYb2tZc2dfQi1lMEtHOXhNd2g1dXByNUk4SFF6RXJtMF9C
+TFVNLEVRQkt5V09PRlhsSnB6WU84ZTQ0Skc2dWY2TDN2NGJZYmJCQm5LajlPSHdCWGp6bSxFUURQ
+ZHE4eGpBaHl0WXFmR1NYOEtjRldJUmVDdWZzQjlXZGcwcExsWVNPX2g3NncsRVFDdnhKeTRlRzho
+eUhCRnNaN2VlUHhyUnNVUVNGRV9qcHB0UkFZQm1jR19ET0dTLEVRQTFSX0x1UUNMSGxNZ09vMVM0
+RzdZN1cxY2QwRnJBa2JBMTBacTdyZGRLeGk5ayxFUUR1OWlqazQ0Z3JBSGUzRHk5cVlPeS1oaWMt
+dkpyNGQxQ0gzSE55Ti1nVDVMeUwsRVFCbHFzbTE0NERxNlNqYlBJNGpqWnZBMWhxVElQM0N2SG92
+YklmV190LVNDQUxFLEVRQmhGOGpXYXNlX0NuMWROVFRlXzNLTVdRUXpEYlZ3X2xVVWt2VzVrNnM2
+MWlrYixFUUN4RlFBZXhteE9QQWd1czNaQnNfU2xaSGNWRjdpcUFqMFVYMEJMUmI2ZENPUkUsRVFB
+dmxXRkR4R0YybFhtNjd5NHl6QzE3d1lLRDlBMGd1d1BrTXMxZ09zTV9fTk9ULEVRQ3hFNm1VdFFK
+S0ZuR2ZhUk9US090MWxaYkRpaVgxa0NpeFJ2N053MklkX3NEcyxFUUJaX2NhZlB5RHI1S1VUczBh
+TnhoMFpURGhrcEVaT05tTEpBMlNOR2xMbTRDa28K`};
+        var env = {};
+        Object.keys(envWithValuesInBase64).forEach(function (name) {
+          const value = new TextDecoder().decode(
+            Uint8Array.from(
+              atob(envWithValuesInBase64[name]),
+              c => c.charCodeAt(0))
+          ).slice(0,-1);
+          env[name] = value.startsWith("xApWdRrX99kPrVggE") ? JSON.parse(value.slice("xApWdRrX99kPrVggE".length)) : value;
+        });
+        window.__VITE_ENVS = env;
+      })();
+    </script><script src="https://telegram.org/js/telegram-web-app.js"></script>
+      <script type="module" crossorigin src="/assets/index.BvY78shU.js"></script>
+      <link rel="modulepreload" crossorigin href="/assets/react.CagK8l2W.js">
+      <link rel="stylesheet" crossorigin href="/assets/index.CkqMhgx4.css">
+    </head>
+    <body>
+        <div id="root"></div>
+    <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"2323ee73a67546728308e2c55280fe54","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
